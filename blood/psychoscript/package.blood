@@ -5,7 +5,7 @@
 /// `std.sys.*` OS-backed `ps.run*`, `psychoscript.ffi` for the C11 shared library,
 /// and `psychoscript-cli` for the command-line runner.
 Package {
-    name: "psychoscript"
+    name: "ps"
     src: "src"
     deps: [Dep { name: "regex", source: .Blood, caps: [.Clock, .Stdio] }]
     caps: [.Clock, .Stdio]
