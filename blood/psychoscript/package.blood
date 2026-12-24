@@ -7,7 +7,7 @@
 Package {
     name: "psychoscript"
     src: "src"
-    deps: [Dep { name: "regex", source: .Blood, caps: [] }]
+    deps: [Dep { name: "regex", source: .Blood, caps: [.Clock, .Stdio] }]
     caps: []
     test_caps: [.Clock]
 }
